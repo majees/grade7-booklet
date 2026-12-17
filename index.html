@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Grade 7 exam booklet</title>
+<meta name="claude:search" content="A Grade 7 English exam practice booklet with listening, grammar, vocabulary, reading and writing sections. Students choose a section and a practice set, then answer picture-choice, True/False, gap-fill, matching, short-answer or writing tasks and check their answers for a mark. Instructions, menus and feedback are in English and Arabic together. It opens on an illustrated cover with animals and travel pictures, and each section has its own colour: teal, purple, orange or navy. Also: exam booklet, revision quiz, practice test.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Andika;src:url(fonts/andika-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Andika;src:url(fonts/andika-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Tajawal;src:url(fonts/tajawal-arabic-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Tajawal;src:url(fonts/tajawal-arabic-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Fredoka;src:url(fonts/fredoka-latin-wght-normal.woff2) format("woff2");font-weight:300 700;font-display:swap}
+:root{color-scheme:light;--bg:#f5f8fd;--card:#fff;--ink:#1b2444;--soft:#fff4cc;--line:#d8e0f0;--good:#0b7a3e;--bad:#b3261e;--c1:#f5f8fd;--c0:#eef3fb}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#10172f;--card:#1a2347;--ink:#eef1ff;--soft:#3d3512;--line:#36427a;--good:#6fdc9c;--bad:#ff9c94;--c1:#151d3d;--c0:#26315f}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#10172f;--card:#1a2347;--ink:#eef1ff;--soft:#3d3512;--line:#36427a;--good:#6fdc9c;--bad:#ff9c94;--c1:#151d3d;--c0:#26315f}
+[data-g]{--sec:#123a9c;--tint:#dfe9fc;--pick:#123a9c}
+[data-g=l]{--sec:#0b7c7e;--tint:#d8f3f1;--pick:#0b7c7e}[data-g=g]{--sec:#6a3aa5;--tint:#ece1f9;--pick:#6a3aa5}[data-g=r]{--sec:#c2410c;--tint:#ffe6da;--pick:#b83c0a}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) [data-g]{--tint:#1c2d62;--pick:#a9c2ff}:root:not([data-theme=light]) [data-g=l]{--tint:#113c46;--pick:#74d9d6}:root:not([data-theme=light]) [data-g=g]{--tint:#32265a;--pick:#cfb1f8}:root:not([data-theme=light]) [data-g=r]{--tint:#4a291e;--pick:#ffb190}}
+:root[data-theme=dark] [data-g]{--tint:#1c2d62;--pick:#a9c2ff}:root[data-theme=dark] [data-g=l]{--tint:#113c46;--pick:#74d9d6}:root[data-theme=dark] [data-g=g]{--tint:#32265a;--pick:#cfb1f8}:root[data-theme=dark] [data-g=r]{--tint:#4a291e;--pick:#ffb190}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Andika,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+.w{max-width:900px;margin:auto;padding-inline:16px}
+@media(max-width:480px){.w{padding-inline:12px}}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:Fredoka,Andika,sans-serif;font-weight:600}a{-webkit-tap-highlight-color:transparent}[hidden]{display:none!important}
+.en,.ar{display:block}.ar{direction:rtl;unicode-bidi:isolate;font-family:Tajawal,Andika,Tahoma,sans-serif;font-weight:500;line-height:1.5}
+h1 .ar,h2 .ar,h3 .ar,.msg .ar,.r .ar,#n .ar,legend .ar,button .ar,a .ar,.tip .ar{font-weight:700}
+a:focus-visible,button:focus-visible{outline:3px solid #ff9d00;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body data-g="w">
+<style>
+.top{position:sticky;top:0;z-index:10;background:var(--card);box-shadow:0 2px 12px rgba(16,30,80,.14)}
+#sec{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;padding:6px 8px}
+#sec a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:60px;text-align:center;border-radius:14px;color:var(--ink);text-decoration:none;font:500 13px/1.2 Fredoka,Andika,sans-serif}
+#sec img,#sec svg{display:block;width:32px;height:32px}#sec .ar{font-size:13px;line-height:1.35}#sec a[aria-current]{background:var(--tint);color:var(--pick);font-weight:600;box-shadow:inset 0 -4px 0 var(--pick)}
+@media(min-width:700px){#sec a{flex-direction:row;gap:10px;font-size:17px;min-height:54px}}
+header{position:relative;background:var(--tint);padding:20px 0 46px;overflow:hidden}
+.hd{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center}
+h1{font-size:clamp(32px,8vw,48px);line-height:1.05;color:var(--pick)}#sub{margin-top:6px}h1 .ar{font-size:.66em;line-height:1.35;text-align:left}#sub .ar{text-align:left}
+#pic{width:clamp(104px,28vw,168px);aspect-ratio:1;border-radius:50%;border:5px solid #fff;box-shadow:0 4px 14px rgba(16,30,80,.2);background:#fff;object-fit:cover}
+#parts{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin-top:16px;padding:5px;border-radius:18px;background:var(--card)}
+#parts a{display:grid;place-content:center;min-height:56px;padding:5px;border-radius:14px;color:var(--ink);text-decoration:none;font:500 17px/1.2 Fredoka,Andika,sans-serif;text-align:center}
+#parts a[aria-current]{background:var(--sec);color:#fff}
+.sets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}header .sets{margin-top:12px}
+.sets a{display:grid;place-content:center;text-align:center;min-height:56px;padding:5px 2px;border-radius:14px;border:2px solid var(--pick);background:var(--card);color:var(--pick);text-decoration:none;font:600 17px/1.2 Fredoka,Andika,sans-serif}
+.sets a[aria-current]{background:var(--sec);border-color:var(--sec);color:#fff}a .ar{font-size:15px;line-height:1.4}.sets small{margin-left:6px;font:700 14px/1.2 Andika,sans-serif;color:var(--good)}.sets a[aria-current] small{color:#fff}
+.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:28px;display:block;fill:var(--bg)}
+.how{position:relative;margin-top:-14px}.how p{background:var(--soft);border-radius:18px;padding:14px 18px;display:grid;gap:10px}.how .ar{border-top:1px solid rgba(120,100,20,.3);padding-top:10px;font-size:18px;line-height:1.7}
+.bar{position:sticky;top:var(--h,86px);z-index:9;padding:10px 0}.bar .w>*{box-shadow:0 2px 12px rgba(16,30,80,.16);border-radius:27px}#noau{background:var(--card);padding:12px 18px}
+audio{display:block;width:100%;height:54px}
+</style>
+<div class="top"><nav class="w" id="sec" aria-label="Sections"></nav></div>
+<style>
+#home{padding-bottom:28px}.cov{display:block;width:100%;height:auto;aspect-ratio:1280/1132;object-fit:cover;object-position:top;background:#fff}
+.in{display:grid;gap:16px;padding-top:18px}.pr{display:grid;gap:8px;background:var(--card);border-radius:20px;padding:14px 18px}.pr p{font-weight:700}.pr div{height:12px;border-radius:6px;background:var(--c0);overflow:hidden}.pr i{display:block;height:100%;border-radius:6px;background:#fec20f}
+.gr{background:var(--card);border-radius:24px;overflow:hidden;box-shadow:0 2px 12px rgba(16,30,80,.08)}
+.gr>div{display:flex;align-items:center;gap:14px;background:var(--tint);padding:14px 18px}.gr>div img{width:62px;height:62px;flex:none}.gr h2{font-size:26px;line-height:1.1;color:var(--pick)}
+.gr section{padding:14px 18px 18px;display:grid;gap:10px}.gr section+section{border-top:1px solid var(--line)}.gr h3{font-size:19px;line-height:1.3}.gr h3 i{font:400 16px/1.3 Andika,sans-serif}.gr h3 .ar,.gr h3 .ar i{font-family:Tajawal,Tahoma,sans-serif}.gr h3 .ar i{font-weight:500}.gr h3 .ar,.gr h2 .ar{font-size:.9em}.gr>div>span{flex:1}.gr>div p{display:flex;flex-wrap:wrap;gap:0 12px;justify-content:space-between}.gr h2,.gr h3,.pr p{display:flex;flex-wrap:wrap;gap:0 12px;justify-content:space-between;align-items:baseline}.gr h2 .ar,.gr h3 .ar,.pr .ar,.gr>div .ar{margin-left:auto}
+@media(min-width:960px){#home{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:28px;max-width:1240px;margin:auto;padding:28px 24px;align-items:start}.cov{aspect-ratio:1280/1792;border-radius:24px;position:sticky;top:94px;max-height:calc(100vh - 120px);object-fit:contain;background:none}.in{padding:0;margin:0;max-width:none;width:100%;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.pr{grid-column:1/-1}}
+</style>
+<div id="home"><img class="cov" src="art/cover.webp" alt="English Exam Questions, exam practice booklet: awesome animals, travel and entertainment" width="1280" height="1792"><div class="w in" id="list"></div></div>
+<style>
+#stats{padding-block:22px 34px}#stats h1{display:flex;flex-wrap:wrap;gap:0 16px;align-items:baseline}.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:16px}.big div,.stat,.box{background:var(--card);border-radius:20px;padding:16px;box-shadow:0 2px 12px rgba(16,30,80,.07)}
+.big b{display:block;font:600 42px/1.1 Fredoka,Andika,sans-serif;color:var(--pick)}.stat{margin-top:12px;padding:0}.stat summary{cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;padding:14px 16px;min-height:56px;list-style:none;font:600 18px/1.3 Fredoka,Andika,sans-serif;color:var(--pick)}.stat summary::-webkit-details-marker{display:none}.stat summary small{font:400 15px/1.4 Andika,sans-serif;color:var(--ink)}
+.stat ol{list-style:none;margin:0;padding:0 16px 14px}.stat li{border-top:1px solid var(--line);padding:12px 0;display:grid;gap:6px}.stat li div{height:12px;border-radius:6px;background:var(--c0);overflow:hidden}.stat li i{display:block;height:100%;background:var(--pick);border-radius:6px}.stat li p{display:flex;flex-wrap:wrap;gap:0 18px;font-weight:700}
+.box{margin-top:16px;display:grid;gap:10px}.box label{display:flex;gap:12px;align-items:center;min-height:44px}.box input{width:24px;height:24px;flex:none;margin:0;accent-color:var(--sec)}#ppl:empty{display:none}
+</style>
+<div id="stats" class="w" hidden></div>
+<div id="page" hidden>
+<header><div class="w"><div class="hd"><div><h1 id="h">Listening</h1><p id="sub"></p></div><img id="pic" alt=""></div><nav id="parts" aria-label="Parts of this section"></nav><nav id="nav" class="sets" aria-label="Practice sets"></nav></div>
+<svg class="wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34C200 4 380 4 600 28S1010 62 1200 24V60H0Z"/></svg></header>
+<div class="how"><div class="w"><p id="how"></p></div></div>
+<div class="bar" id="bar"><div class="w"><audio id="au" controls preload="metadata"></audio><p id="noau" hidden><span class="en">The audio did not load. Check your internet, then open the page again.</span><span class="ar" lang="ar">لم يتم تحميل الصوت. تأكد من اتصال الإنترنت ثم افتح الصفحة مرة أخرى.</span></p></div></div>
+<style>
+fieldset{border:0;margin:16px 0 0;padding:18px 16px;background:var(--card);border-radius:22px;box-shadow:0 2px 12px rgba(16,30,80,.07)}
+legend{float:left;width:100%;font-weight:700;font-size:19px;line-height:1.35;margin-bottom:12px;padding:0;display:flex;gap:10px}
+legend b{flex:none;width:32px;height:32px;margin-top:-3px;border-radius:50%;background:var(--sec);color:#fff;display:grid;place-items:center;font-size:17px}
+.opts{clear:both;display:grid;gap:clamp(6px,2vw,16px)}
+.o{position:relative;display:block;cursor:pointer;container-type:inline-size;border-radius:8%/11%;overflow:hidden;background:#dfe6fb;-webkit-tap-highlight-color:transparent}
+.o img{display:block;width:100%;height:100%;object-fit:cover}
+.o input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.l{position:absolute;left:0;top:0;width:16cqw;height:16cqw;border-radius:0 0 50% 0;background:var(--sec);color:#fff;font-weight:700;font-size:10.5cqw;line-height:1;display:grid;place-items:center}
+.b{position:absolute;right:.8cqw;bottom:.4cqw;width:19.6cqw;height:19.6cqw;border-radius:50%;background:#fff;border:1.2cqw solid var(--sec)}
+.o input:checked~.b{background:#16181f;box-shadow:inset 0 0 0 1.4cqw #fff}
+.o::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none}
+.o:has(:checked)::after{box-shadow:inset 0 0 0 4px var(--pick)}.o:has(:focus-visible)::after{box-shadow:inset 0 0 0 5px #ff9d00}
+.o.good::after{box-shadow:inset 0 0 0 5px var(--good)!important}.o.bad::after{box-shadow:inset 0 0 0 5px var(--bad)!important}
+.l,.b{z-index:1}
+.f .b{right:auto;left:.8cqw}
+.s{background:#fff;border:1px solid var(--line);border-radius:12px;aspect-ratio:auto!important}.s img{aspect-ratio:var(--a);height:auto}
+.s::before{content:"";display:block;height:25cqw;background:#e9f4f4}.s .l{top:auto;left:7cqw;bottom:4.5cqw;background:none;color:var(--sec);font-size:17cqw}.s .b{right:5cqw;bottom:3cqw}.s{display:flex;flex-direction:column-reverse}
+.tf{clear:both;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.t{container-type:normal;border-radius:28px;background:var(--c0);min-height:56px;display:flex;align-items:center;justify-content:center;gap:12px;font-weight:700}
+.t .b{position:static;flex:none;width:32px;height:32px;border-width:2px}.t input:checked~.b{box-shadow:inset 0 0 0 4px #fff}
+@media(min-width:760px){.row{display:grid;grid-template-columns:1fr 300px;gap:0 24px;align-items:center}.row legend{float:none;margin:0}.row .r{grid-column:1/-1}}
+.slot,.fo{container-type:normal;border-radius:14px;width:100%;min-height:56px;padding:10px 14px;display:flex;align-items:center;gap:12px;text-align:left;font:400 17px/1.4 Andika,"Segoe UI",Tahoma,sans-serif;color:var(--ink)}
+.slot{clear:both;border:2px solid var(--line);background:var(--c1)}.slot.no{border:2px dashed var(--pick);color:var(--pick);font-weight:700;background:none}
+.slot b{flex:none;width:34px;height:34px;border-radius:50%;background:#16181f;color:#fff;border:2px solid var(--sec);display:grid;place-items:center;font-size:16px;line-height:1}
+.pn{display:grid;gap:8px;margin-top:8px;padding:10px;border-radius:16px;background:var(--sec)}
+.fo{background:#fff;color:#141a33}.fo input{z-index:2}.fo .b{position:static;z-index:auto;flex:none;width:34px;height:34px;border-width:2px;display:grid;place-items:center;color:#16181f;font-weight:700;font-size:16px;line-height:1}
+.fo input:checked~.b{color:#fff;box-shadow:none}.fo em{font-style:normal;font-weight:700;color:#8a3b00}
+.ans{clear:both;display:block;width:100%;min-height:52px;padding:10px 14px;border:2px solid var(--line);border-radius:14px;background:var(--c1);color:var(--ink);font:17px/1.4 Andika,"Segoe UI",Tahoma,sans-serif}
+.ans:focus{outline:3px solid #ff9d00;outline-offset:1px}.ans.good{border:4px solid var(--good)}.ans.bad{border:4px solid var(--bad)}
+.txt h2{color:var(--pick);font-size:25px;line-height:1.3}.rev{display:block;margin-top:8px;min-height:52px;padding:6px 18px;font-size:16px}.smp{display:block;margin-top:6px;font-weight:400}
+textarea.ans{resize:vertical;line-height:1.7}.ff{text-align:center;border:2px solid var(--pick);border-radius:12px;background:var(--c1);padding:16px;display:grid;gap:8px;line-height:1.5}
+#fb{display:grid;gap:12px;padding-top:0}#fb>*:first-child{margin-top:14px}#fb ul{margin:0;padding-left:22px;display:grid;gap:6px}#fb .msg{font-weight:700}#sf{color:var(--bad)}
+#fb .pts{list-style:none;padding:0}.pts li{display:flex;gap:12px;align-items:baseline;border-bottom:1px solid var(--line);padding:6px 0}.pts b{flex:none;width:92px;color:var(--bad)}.pts .in b{color:var(--good)}
+#ck{margin-top:14px;display:grid;gap:4px}#ck p{font-weight:700}#ck label{display:flex;align-items:center;gap:12px;min-height:44px;cursor:pointer}#ck input{flex:none;width:24px;height:24px;margin:0;accent-color:var(--sec)}
+blockquote{white-space:pre-line}.act{display:flex;flex-wrap:wrap;gap:10px}.act button{padding:6px 16px;font-size:16px}blockquote{margin:0;padding:16px;border-radius:12px;background:var(--soft);line-height:1.7}
+.tip{font-weight:700;line-height:1.4;display:flex;flex-wrap:wrap;gap:2px 14px;justify-content:space-between}#fb .msg{display:flex;flex-wrap:wrap;gap:0 14px;justify-content:space-between}#fb .ar,.tip .ar{margin-left:auto}#fb li .ar,#fb .act .ar{margin:0}#ck .msg .ar{margin-left:auto}.r .ar,#n .ar,legend label .ar{text-align:left}.pts b .ar{font-size:15px;text-align:left}.gap.on{background:#ffd34e;color:#141a33}
+.pop{position:absolute;z-index:5;left:8px;right:8px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:8px;background:var(--sec);border-radius:16px}
+.pop p{grid-column:1/-1;color:#fff;font-size:16px;line-height:1.4;padding:4px 6px}.pop p b{color:#ffd34e}
+.pk{-webkit-tap-highlight-color:transparent;border:0;border-radius:10px;background:#fff;color:#141a33;min-height:72px;padding:8px 2px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:16px;line-height:1.15}
+.pk b{width:28px;height:28px;border-radius:50%;border:2px solid var(--sec);display:grid;place-items:center;font-size:14px;line-height:1}.pk.sel b{background:#16181f;color:#fff}
+.txt{position:relative;background:var(--card);border-radius:22px;padding:20px 18px;margin-top:16px;box-shadow:0 2px 12px rgba(16,30,80,.07);display:grid;gap:14px;line-height:1.9}
+.gap{-webkit-tap-highlight-color:transparent;display:inline;min-height:0;padding:1px 8px;border:0;border-bottom:2px solid var(--pick);border-radius:4px 4px 0 0;background:var(--tint);color:var(--pick);font:700 17px/1.4 Andika,"Segoe UI",Tahoma,sans-serif}
+.rev .ar{margin:0}.gap.no{padding-inline:8px 34px}
+.q span.cur{color:var(--pick);border-bottom:2px solid var(--pick);padding-inline:2px}.q .oth{font-weight:400}
+.ws{clear:both;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.w3{container-type:normal;border-radius:16px;background:var(--c0);min-height:84px;padding:10px 4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-weight:700;text-align:center;line-height:1.2}
+.w3 .b{position:static;z-index:auto;flex:none;width:34px;height:34px;border-width:2px;display:grid;place-items:center;color:#16181f;font-size:16px;line-height:1}
+.w3 input{z-index:2}.w3 input:checked~.b{color:#fff;box-shadow:none}
+@media(min-width:620px){.w3{flex-direction:row;gap:12px;min-height:56px;border-radius:28px}}
+@media(max-width:480px){fieldset{padding:16px 10px}.opts{gap:5px}.w3{font-size:16px}}
+.r{clear:both;font-weight:700;padding-top:12px}.r{display:flex;flex-wrap:wrap;gap:0 14px;align-items:baseline}.r:empty{display:none}.r .smp{flex-basis:100%}.r.ok{color:var(--good)}.r.no{color:var(--bad)}.r.no .smp{color:var(--ink)}
+footer{padding:16px 0 28px;overflow-anchor:none}footer .w>div{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--card);border-radius:22px;padding:18px 16px;box-shadow:0 2px 12px rgba(16,30,80,.07)}
+#n{flex:1 1 180px;font:600 20px/1.3 Fredoka,Andika,sans-serif}@media(max-width:560px){#n{flex-basis:100%}footer button{flex:1 1 130px;padding:0 10px}}
+button .ar{font-size:15px;line-height:1.4}button{font:600 17px/1.2 Fredoka,Andika,sans-serif;min-height:56px;padding:6px 20px;border-radius:26px;border:2px solid var(--pick);background:none;color:var(--pick);cursor:pointer}
+#nx{flex:1 1 100%;order:9;display:grid;place-content:center;text-align:center;min-height:56px;padding:6px;border-radius:24px;background:var(--tint);color:var(--pick);font:600 17px/1.2 Fredoka,Andika,sans-serif;text-decoration:none}
+#chk{background:var(--sec);border-color:var(--sec);color:#fff}button:focus-visible{outline:3px solid #ff9d00;outline-offset:2px}
+</style>
+<main class="w"><div id="txt" class="txt" hidden></div><div id="qs"></div></main>
+<footer><div class="w"><div><p id="n" role="status"></p><a id="nx" hidden></a><button id="clr" type="button">Clear answers</button><button id="chk" type="button" hidden>Check my answers</button></div></div></footer>
+</div>
+<style>
+.end{position:relative;overflow:hidden;padding-top:8px}.art{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;max-width:1240px;margin:auto}.art img{display:block;height:auto}.art img:first-child{width:min(38%,300px)}.art img:last-child{width:min(56%,440px)}
+.end p{position:relative;background:#0b2265;color:#fff;text-align:center;font:600 20px/1.3 Fredoka,Andika,sans-serif;padding:16px 12px 22px}.end b{color:#fec20f;font-weight:600}
+</style>
+<div class="end"><div class="art" aria-hidden="true"><img src="art/animals.webp" alt="" width="506" height="634" loading="lazy"><img src="art/travel.webp" alt="" width="766" height="594" loading="lazy"></div><p><span class="en">Practice <b>•</b> Learn <b>•</b> Succeed!</span><span class="ar" lang="ar">تدرّب <b>•</b> تعلّم <b>•</b> انجح!</span></p></div>
+<script src="config.js"></script>
+<script>{
+// Sections, each with its practice sets. tf: True/False statements. key: correct letters. strip: the bubble goes under the picture. left: the bubble is at the bottom left.
+// Each question: text, picture height, the three picture widths, and what pictures A, B and C show.
+const MAIL='Complete the following task. Write <b>at least 80 words</b>. Your writing should be organized and clear.';
+const GAPS='Read the text below and choose the correct word (A, B or C) for each gap (1–10).';
+const SECTIONS=[
+{slug:'listening-1',name:'Listening 1',sub:'Items 1–5 (5 marks)',sets:[
+{id:'L1_Set1',key:'CABCA',qs:[
+['What job does Tariq want to do in the school show?',162,[221,230,216],['A clown with a red nose and curly wig','A boy drawing a cartoon on a computer','A boy with a video camera']],
+['Which animal is Huda talking about?',156,[216,230,221],['A camel','A seal','A duck']],
+['What does Salim forget to pack in his bag?',144,[230,221,216],['Flip-flops','A charger','A passport']],
+['Where is the family going this afternoon?',149,[216,230,221],['A planetarium','A bowling alley','An aquarium']],
+['How is Maha going to travel to Salalah tomorrow?',148,[221,230,216],['A bus','A rocket','A train']]]},
+{id:'L1_Set2',key:'ACBAC',strip:true,qs:[
+['Where are the children going tomorrow?',145,[173,189,173],['An ice rink','A 3D cinema','A circus']],
+['Which animal is Sami describing?',147,[186,173,173],['An eagle','A snake','A bee']],
+['What does Laila need to buy before her trip?',140,[186,173,173],['A suitcase','A toothbrush and toothpaste','A raincoat']],
+['What job does Ali’s uncle do?',142,[173,171,187],['A man with a puppet','A stuntman jumping over cars','A face painter']],
+['What is the weather like where Fahad is right now?',145,[170,187,163],['Hot and sunny','Rainy','Snowy']]]},
+{id:'L1_Set3',key:'BCABA',left:true,qs:[
+['Where did Mazin go last weekend?',142,[231,216,217],['An art gallery','A planetarium','A theme park']],
+['Which animal did Nawal see in the desert?',142,[231,217,216],['A leopard','A scorpion','A gazelle']],
+['How many tickets does the boy buy at the fort?',142,[216,231,217],['Three people with three tickets','Four people with four tickets','Two people with two tickets']],
+['What is Amani going to buy at the market?',153,[231,217,216],['A backpack','A colourful bangle','A travel guide']],
+['What time does the train to Edinburgh leave?',142,[216,217,231],['A clock showing half past four','A clock showing quarter past four','A clock showing quarter to five']]]}]},
+{slug:'listening-2',name:'Listening 2',sub:'Items 6–10 (5 marks)',sets:[
+{id:'L2_Set1',tf:true,key:'TTFTF',how:'You are going to hear a dialogue between Nadia and Omar. Listen, and for each item, shade in the bubble to show whether the statement is True or False.',qs:[
+['Nadia has been a member of the school drama club since last year.'],
+['Omar thinks the animal under the leaves must be a hedgehog because it had spines.'],
+['Nadia is going to take a big suitcase and a raincoat to Nizwa.'],
+['Their bus to Nizwa leaves at eight o’clock in the morning.'],
+['Omar is worried about the long journey because he doesn’t like travelling by coach.']]},
+{id:'L2_Set2',tf:true,key:'FTFTT',how:'You are going to hear a dialogue between Reem and Ziad. Listen, and for each item, shade in the bubble to show whether the statement is True or False.',qs:[
+['Reem’s family are flying to Cairo tomorrow morning.'],
+['Ziad has wanted to see a show at the Royal Opera House for years.'],
+['Reem is going to pack a heavy guidebook in her suitcase.'],
+['Ziad thinks the animal in the photo must be a shark because it has fins.'],
+['Their plane takes off at quarter to nine tonight.']]},
+{id:'L2_Set3',tf:true,key:'TTTFT',how:'You are going to hear a dialogue between Khalid and Sara. Listen, and for each item, shade in the bubble to show whether the statement is True or False.',qs:[
+['Khalid has been a member of the school wildlife club for two years.'],
+['Sara really doesn’t like spiders.'],
+['If they plant more flowers in the school garden, more bees will come.'],
+['Khalid and Sara are going to travel by train to Muscat next Monday.'],
+['Sara is looking forward to visiting the new aquarium.']]}]},
+{slug:'grammar',name:'Grammar / Vocabulary',sub:'10 marks (1 mark each)',sets:[
+{id:'GV_Set1',key:'BCACBABACB',again:'Read the sentence again.',how:GAPS,
+text:['Last month, our Grade 7 class went on an exciting trip to Muscat. We have learned about entertainment and travel in English, so we were very excited. At the museum, we met a friendly guide who has worked there {1} six years. On the way there, we saw a street {2} with colourful costumes and music.',
+'After lunch, we visited the aquarium. We saw fish with shiny {3} and sharks that can {4} fast through the water. If you touch a jellyfish, it might {5} you, so we stayed safe!',
+'Tomorrow, we {6} going to visit a safari park with our parents. My dad says we {7} leave the house early because traffic gets busy. I {8} to take my camera so I can take lots of photos. I’m also going to pack my {9} with my toothbrush and soap. The coach {10} at 7:30 a.m. sharp!'],qs:[
+['from','for','since'],['presenter','puppeteer','performer'],['scales','whiskers','horns'],['lay eggs','curl up','dive'],['dig','sting','roar'],
+['are','am','is'],['going to','will','are'],['’m going','go','’ll'],['guidebook','pillow','washbag'],['leaving','leaves','leave']]},
+{id:'GV_Set2',key:'CABCACBACB',again:'Read the sentence again.',how:GAPS,
+text:['My cousin Tariq is a/an {1} who draws cartoons for children’s TV shows. He has worked in television {2} 2021. Last week, he visited our school and told us a funny story about a giant Komodo dragon. “Look at its sharp claws,” he said. “It {3} be a small lizard—it’s three metres long!” If a Komodo dragon {4} another animal, that animal will get very sick because of its venom.',
+'Next Saturday, my family and I {5} visiting the Science Museum in Muscat. I {6} take my notebook so I can write down interesting facts. We are going to {7} the bus at eight o’clock. The museum doors {8} at nine o’clock sharp. I’m also going to put a {9} in my bag in case it rains, and some {10} in case someone gets a headache.'],qs:[
+['costume designer','sound editor','animator'],['since','in','for'],['might','can’t','must'],['will bite','bite','bites'],['are','am','is'],
+['going to','won’t','’ll'],['land','catch','take off'],['open','opening','opens'],['pillow','soap','raincoat'],['flip-flops','medicine','whiskers']]},
+{id:'GV_Set3',key:'ABCACBCABA',again:'Read the sentence again.',how:GAPS,
+text:['Have you ever been to a circus? Cirque du Soleil is one of the most famous circuses in the world. They have had their own theatre in Las Vegas {1} 1993. The {2} wear amazing costumes and bright make-up, and they jump and fly through the air!',
+'Last month, I read a folk tale about a platypus. A platypus is a very strange animal because it has fur like a mammal, {3} it has a beak and lays eggs! It {4} be a bird because it cannot fly. If you visit Australia, you {5} see one swimming in a river.',
+'Next week, my brother and I {6} going to travel by train to visit our grandparents. Our train {7} at nine o’clock in the morning, so we must {8} our suitcases tonight. I {9} forget my pillow because I like sleeping on long journeys. I’m really {10} forward to seeing them!'],qs:[
+['since','from','for'],['writers','performers','camera operators'],['so','because','but'],['can’t','might','must'],['did','would','will'],
+['am','are','is'],['leaving','leave','leaves'],['pack','explore','land'],['’ll','won’t','going to'],['looking','excited','waiting']]}]},
+{slug:'reading-1',name:'Reading 1',sub:'5 marks (1 mark each)',sets:[
+{id:'R1_Set1',key:'CADFB',again:'Read both texts again.',how:'Read the five numbered excerpts (1–5) about entertainment, animals and travel. Match each excerpt with the follow-on text (A–F) that continues it best. There is one extra letter you do not need to use.',
+follow:[
+'It must be a hedgehog, so don’t pick it up because it might be scared.',
+'It has white fur and long horns, and it can walk long distances to find food.',
+'I really enjoy fixing sound for films and theatre shows.',
+'I’m going to pack my flip-flops, a sunhat, and my washbag.',
+'The train to Moscow takes more than a week and goes past Lake Baikal.',
+'They tell funny stories and jokes on stage or on TV.'],qs:[
+['I’ve worked as a sound editor for three years.'],
+['This small animal has brown fur, spines, and small paws.'],
+['We’re going to take a trip to Sur next Friday.'],
+['A comedian’s job is to make people laugh.'],
+['If you go to the desert in Oman, you might see an Arabian oryx.']]},
+{id:'R1_Set2',v:3,key:'DFACE',again:'Read both texts again.',how:'Read the five numbered excerpts (1–5). Match each excerpt with the follow-on text (A–F) that continues it best. There is one extra letter you do not need to use.',
+follow:[
+'Please take your seats and check that you have your boarding pass.',
+'You can get off the train in Asia after sleeping for many nights.',
+'Performers sing poems to a special rhythm and jump with swords.',
+'You must wear a helmet and a special harness so you stay safe.',
+'However, it does not need bright light to work.',
+'They use their long striped tails and loud noises to communicate.'],qs:[
+['Treetops Adventure Playground has a 15-metre climbing wall.'],
+['Ring-tailed lemurs live in the forests of Madagascar.'],
+['Our flight from Muscat to Doha leaves in thirty minutes.'],
+['Al Haboot is a traditional Omani performance in Dhofar.'],
+['A bowling alley needs electricity to make sound.']]},
+{id:'R1_Set3',v:3,key:'EABFC',again:'Read both texts again.',how:'Read the five numbered excerpts (1–5). Match each excerpt with the follow-on text (A–F) that continues it best. There is one extra letter you do not need to use.',
+follow:[
+'Their brown or green bodies help them hide on trees like dead leaves.',
+'Children need a new one every five years, while adults change theirs every ten.',
+'You can buy half-price tickets at the ticket office or online.',
+'It uses a sixth sense to find stingrays hiding under the sand.',
+'Trains can travel at 300 kilometres an hour, even in 50°C heat.',
+'Therefore, children there often eat ice cream while Europe has winter.'],qs:[
+['The Haramain High-Speed railway connects Makkah and Madinah.'],
+['Giant prickly stick insects live in the forests of Australia.'],
+['Remember to check the date on your passport before you fly.'],
+['In Australia, December, January, and February are in summer.'],
+['City Beach Aquarium has a special offer in September.']]}]},
+{slug:'reading-2',name:'Reading 2',sub:'5 marks (1 mark each)',sets:[
+// Short answers: question, sample answer, accepted pattern, rejected pattern, words where one wrong letter is allowed.
+{id:'R2_Set1',again:'Read the story again.',how:'Read the story below and write a SHORT answer to each Wh-question (1–5).',title:'A Busy Day in Sohar',
+story:['Sara and her brother Hamad have been excited since early morning because their parents planned a special day out in Sohar. First, they visited a small art gallery near the corniche. Sara loves painting and has wanted to be a costume designer since she was nine. She liked the bright colours on the walls, though she got tired after looking at so many pictures.',
+'In the afternoon, they went to a park by the sea where they saw seabirds with white feathers and sharp beaks diving for small fish. Hamad pointed to a crab on the rocks and said, “It might be a crab, or it could be another sea creature with claws. We shouldn’t touch it!”',
+'Before going home, their father checked his phone for the return schedule. “The bus leaves at six o’clock,” he said. “If we walk slowly, we’ll miss it!” They quickly packed their small rucksacks, put on their light jackets, and walked to the bus stop. Hamad said, “I’m going to sleep on the bus because I’m really tired, and I’ll tell Mum about the seabirds tomorrow.” They arrived home safely just before dark.'],qs:[
+['Where did Sara and Hamad go first in the morning?','To a small art gallery (near the corniche).',/\bgallery\b/,/\bpark\b/,'gallery'],
+['How long has Sara wanted to be a costume designer?','Since she was nine.',/\b(since|when|was|age)\b.*\b(nine|9)\b/,/\b(nine|9) years?\b(?! old)/,'since'],
+['What were the seabirds doing to catch small fish?','Diving (for small fish).',/\b(diving|dive|dived|dove)\b/,null,'diving'],
+['What time does the bus leave?','At six o’clock.',/\b(six|6|18 00)\b/,/\b(six|6) (thirty|30|fifteen|15)\b|\b(half|quarter|morning|am|a m)\b/,''],
+['What is Hamad going to do on the bus?','Sleep (on the bus).',/\b(sleep|sleeping|nap)\b/,/\b(not|won t|wont) sleep/,'sleep sleeping']]},
+{id:'R2_Set2',again:'Read the story again.',how:'Read the story below and write a SHORT answer to each Wh-question (1–5).',title:'The Missing Passport',
+story:['Last Thursday, Faisal and his dad were getting ready for a weekend trip to Salalah. Faisal had packed his suitcase the night before with light clothes, a washbag, and his tablet charger. “Have you got your passport?” Dad asked at the front door. Faisal checked his small rucksack, looked under his pillow, and checked inside his raincoat pockets, but it wasn’t there!',
+'“It can’t be in the suitcase because I locked it yesterday,” Faisal said. “If we don’t find it soon, we’ll miss our flight!” Just then, Faisal’s little sister, Maryam, walked into the hallway holding a small blue book. “Look! I found this next to the cat’s basket in the living room,” she smiled.',
+'Faisal was so relieved. “Thanks, Maryam! You saved our holiday!” They quickly got into the car and drove to the airport. Their plane took off at half past ten, and they landed in Salalah two hours later. Faisal looked out of the window at the green mountains and said, “I’m going to take hundreds of photos with my tablet!”'],qs:[
+['Where were Faisal and his dad going for the weekend?','To Salalah.',/\bsalalah\b/,null,'salalah'],
+['What did Faisal pack in his suitcase the night before?','Light clothes, a washbag, and his tablet charger.',/\b(clothes|clothing|wash ?bag|charger)\b/,/\b(passport|pillow|raincoat)\b/,'clothes washbag charger'],
+['Who found Faisal’s passport?','His little sister, Maryam.',/\b(maryam|sister)\b/,/\b(dad|father|brother)\b/,'maryam sister'],
+['What time did their plane take off?','At half past ten.',/\bhalf past (ten|10)\b|\b10 ?30\b|\bten thirty\b/,null,''],
+['What is Faisal going to do in Salalah?','Take hundreds of photos (with his tablet).',/\b(photos|photographs?|pictures)\b/,null,'photos pictures']]},
+{id:'R2_Set3',again:'Read the story again.',how:'Read the story below and write a SHORT answer to each Wh-question (1–5).',title:'The Nature Hunt Prize',
+story:['Today, Sabah and Noora’s Grade 7 class went on a nature hunt at the local park. Their teacher, Miss Huda, gave each pair a list of four animals to find. “If you take photos of all four animals before noon, you’ll win a special prize,” Miss Huda said. Sabah looked at the list: an animal with antennae, one with spines, one with scales and fins, and one that lays eggs.',
+'First, the girls walked to the lake and saw small grey fish swimming near the rocks. “Fish have fins and scales!” Noora said, taking a photo. Next to the lake, they spotted tall pink flamingos standing in the water. Sabah smiled and took a second photo because flamingos lay eggs.',
+'After that, they searched under the trees and found a small brown hedgehog curled up in the dry leaves. “It has sharp spines, so we mustn’t touch it,” Sabah whispered. Finally, as they walked back to the school bus at quarter to twelve, Noora noticed a shiny black beetle on the bus window. “Look at its long antennae! That’s all four animals!” she cheered. Miss Huda smiled and gave them two wildlife books as their prize.'],qs:[
+['Who gave the class a list of animals to find?','Their teacher, Miss Huda.',/\b(huda|teacher)\b/,/\b(sabah|noora)\b(?! s)/,'teacher'],
+['Where did Sabah and Noora find the small grey fish?','At/In the lake (near the rocks).',/\b(lake|rocks?)\b/,/\b(trees|leaves|bus)\b/,''],
+['Why didn’t the girls touch the hedgehog?','Because it had sharp spines.',/\b(spines?|spiny|sharp|spikes?|spiky)\b/,null,'spines sharp'],
+['What time did the girls walk back to the school bus?','At quarter to twelve.',/\bquarter to (twelve|12)\b|\b11 ?45\b|\beleven forty five\b/,null,'quarter twelve'],
+['What prize did Miss Huda give Sabah and Noora?','Two wildlife books.',/\bbooks\b|\bwildlife book\b/,null,'wildlife']]}]},
+{slug:'writing-1',name:'Writing 1',sub:'5 marks',sets:[
+// Writing: points are [what to look for, pattern(s) that must all appear]; the first is the title of the fact file.
+{id:'W1_Set1',essay:true,full:true,qs:[],keys:'national animal desert horns grass leaves group groups fifteen thirty',how:'Look at the seven information points in the fact file below about an animal from the curriculum. Write a full paragraph (information text) including <b>all seven points</b>. Write in full sentences and do not use abbreviations.',
+points:[['Arabian oryx',/\boryx(es)?\b/],['National animal of Oman',/\bnational animal\b/],['Desert areas in Oman',/\bdeserts?\b/],['White fur and long horns',/\bwhite\b/,/\bhorns?\b/],['Food: grass and leaves',/\bgrass\b/,/\b(leaves|leaf|leafs)\b/],['Gets water from its food',/\bwater\b/],['Lives in groups of 15 to 30',/\b(groups?|herds?)\b/,/\b(15|fifteen)\b/,/\b(30|thirty)\b/]],
+model:'The Arabian oryx is the national animal of Oman. It lives in desert areas in Oman. It has white fur and long horns. The oryx eats grass and leaves. It gets water from its food, so it can live in very dry places. Arabian oryxes live in groups of 15 to 30 animals. They are beautiful animals, and we should protect them.'},
+{id:'W1_Set2',essay:true,qs:[],keys:'vertebrate reptile rivers america centimetres kilograms animals breathe',how:'Write a paragraph about a <b>famous animal</b> called the <b>Mata mata turtle</b>. Use <b>ALL</b> the information in the box. Your writing should be correct and well organized.',
+points:[['Mata mata turtle',/\bmata ?mata\b/],['Vertebrate reptile',/\bvertebrate\b/,/\breptiles?\b/],['Warm lakes, ponds, and rivers in South America',/\blakes?\b/,/\bponds?\b/,/\brivers?\b/,/\bsouth america\b/],['Very long neck and very long nose',/\bneck\b/,/\bnose\b/],['Up to 45 centimetres long',/\b(45|forty five) ?(cm|cent)/],['Weighs up to 15 kilograms',/\b(15|fifteen) ?(kg|kilo)/],['Food: Fish and other small animals',/\bfish\b/,/\b(other|small|little) animals?\b/],['Lays eggs / uses its long nose to breathe air',/\beggs?\b/,/\bbreath/]],
+model:'The mata mata turtle is a famous animal. It is a vertebrate reptile. It lives in warm lakes, ponds and rivers in South America. It has a very long neck and a very long nose. The mata mata turtle can grow up to 45 centimetres long and weighs up to 15 kilograms. It eats fish and other small animals. It lays eggs, and it uses its long nose to breathe while it is in the water.'},
+{id:'W1_Set3',essay:true,qs:[],keys:'hammerhead hammer vertebrate oceans metres kilograms crabs lobsters squid stingrays',how:'Write a paragraph about a <b>famous animal</b> called the <b>Great hammerhead shark</b>. Use <b>ALL</b> the information in the box. Your writing should be correct and well organized.',
+points:[['Great hammerhead shark',/\bhammer ?head\b/],['Vertebrate fish',/\bvertebrate\b/,/\bfish\b/],['Warm water in oceans around the world',/\bwarm\b/,/\b(oceans?|seas?)\b/,/\bworld\b/],['A head that looks like a hammer',/\bhead\b/,/\b(like|as|shape|shaped|similar)\b.{0,12}\bhammer\b|\bhammer shaped?\b/],['Up to 6 metres long',/\b(6|six) ?(m|metres?|meters?)\b/],['Weighs up to 450 kilograms',/\b(450|four hundred and fifty|four hundred fifty) ?(kg|kilo)/],['Food: Crabs, lobsters, squid, fish, and stingrays',/\bcrabs?\b/,/\blobsters?\b/,/\bsquids?\b/,/\bfish\b/,/\bsting ?rays?\b/],['Does not lay eggs',/\b(not|doesn t|doesnt|don t|dont|never|no)\b.{0,10}\beggs?\b/]],
+model:'The great hammerhead shark is a famous animal. It is a vertebrate fish. It lives in warm water in oceans around the world. It has a head that looks like a hammer. The great hammerhead shark can grow up to 6 metres long and weighs up to 450 kilograms. It eats crabs, lobsters, squid, fish and stingrays. It does not lay eggs.'}]},
+{slug:'writing-2',name:'Writing 2',sub:'5 marks',sets:[
+// Emails: min is the least number of words; ticks are the points students check themselves.
+{id:'W2_Set1',essay:true,min:80,qs:[],how:MAIL,sit:'Last weekend you went to a <b>place of entertainment</b> with your family, such as a theme park, an aquarium, a 3D cinema or a science museum.',
+task:'Write <b>an email</b> to Salim/Aisha telling him/her where you went, what you saw and did there, and which part you liked best. Say whether you would like to go again.',
+ticks:['where I went','what I saw there','what I did there','which part I liked best','whether I would like to go again'],
+model:`Hi Salim,
+
+How are you? Last weekend, I went to the aquarium in Muscat with my family. First, we bought our tickets and looked at the map. Then we saw colourful fish, turtles and big sharks. After that, we watched a diver feeding the fish, and I took lots of photos.
+
+I liked the sharks best because they have sharp teeth and they swim very fast. My little brother was scared, but I wasn’t! I would like to go again because we didn’t have time to see everything. Would you like to come with me next time?
+
+Best wishes,
+Ahmed`},
+{id:'W2_Set2',essay:true,min:80,qs:[],how:MAIL,sit:'A <b>trip</b> you are going to take. Your family is going on a trip next month to another city in Oman.',
+task:'Write <b>an email</b> to Khalid/Mariam telling him/her where you are going to go and how you are going to travel. Say what things you are going to take in your suitcase and what you are going to do there.',
+ticks:['where I am going to go','how I am going to travel','what I am going to take in my suitcase','what I am going to do there'],
+model:`Hi Mariam,
+
+How are you? I have some exciting news! Next month, my family and I are going to visit Salalah. We are going to travel by plane because it is a long way from Muscat. Our plane leaves at nine o’clock in the morning.
+
+I am going to pack light clothes, a raincoat, my washbag and my tablet in my suitcase. In Salalah, we are going to visit the beach and the mountains. We are also going to drink coconut water and take lots of photos. I am really looking forward to it!
+
+Love,
+Huda`},
+{id:'W2_Set3',essay:true,min:80,qs:[],how:MAIL,sit:'Your friend Hamad/Noor is going to a <b>safari park</b> with their family for the <b>first time</b>.',
+task:'Write <b>an email</b> to him/her giving advice. Tell him/her what to bring, what animals he/she may see, and what to do and not to do there.',
+ticks:['what to bring','what animals my friend may see','what to do there','what not to do there'],
+model:`Hi Hamad,
+
+I’m happy that you are going to a safari park for the first time! Here is some advice. You should bring a sunhat, a bottle of water and a camera. If you go early in the morning, you might see more animals. You may see lions, giraffes, zebras and an Arabian oryx.
+
+You must stay in the car near the lions because they are dangerous. You should listen to the guide and read the signs. Don’t feed the animals, and don’t make loud noises because they might be scared. Have a great time and send me some photos!
+
+Best wishes,
+Saif`}]}];
+// English and Arabic together. two() takes both texts; T() looks the Arabic up here.
+const two=(e,a)=>`<span class="en">${e}</span><span class="ar" lang="ar">${a}</span>`;
+const AR={'Home':'الرئيسية','Listening':'الاستماع','Grammar':'القواعد','Reading':'القراءة','Writing':'الكتابة','Grammar / Vocabulary':'القواعد والمفردات','Listening 1':'الاستماع 1','Listening 2':'الاستماع 2','Reading 1':'القراءة 1','Reading 2':'القراءة 2','Writing 1':'الكتابة 1','Writing 2':'الكتابة 2',
+'Listen and answer':'استمع وأجب','Words and grammar in use':'استخدام الكلمات والقواعد','Read and understand':'اقرأ وافهم','Write your ideas':'اكتب أفكارك',
+'choose the picture':'اختر الصورة','true or false':'صواب أو خطأ','match the texts':'طابق النصوص','short answers':'إجابات قصيرة','fact file':'بطاقة معلومات','email':'رسالة بريد إلكتروني','Fill in the gaps':'املأ الفراغات',
+'Items 1–5 (5 marks)':'الأسئلة من 1 إلى 5 (5 درجات)','Items 6–10 (5 marks)':'الأسئلة من 6 إلى 10 (5 درجات)','10 marks (1 mark each)':'10 درجات (درجة لكل سؤال)','5 marks (1 mark each)':'5 درجات (درجة لكل سؤال)','5 marks':'5 درجات',
+'Clear answers':'مسح الإجابات','Clear paragraph':'مسح الفقرة','Clear email':'مسح الرسالة','Check my answers':'تحقّق من إجاباتي','Check my paragraph':'تحقّق من فقرتي','Check my email':'تحقّق من رسالتي','Tap again to clear':'اضغط مرة أخرى للمسح','Back to home':'العودة إلى الرئيسية',
+'Not answered yet.':'لم تُجب عن هذا السؤال بعد.','Correct':'إجابة صحيحة','Not correct. Listen again.':'إجابة غير صحيحة. استمع مرة أخرى.','Not correct. Read the sentence again.':'إجابة غير صحيحة. اقرأ الجملة مرة أخرى.','Not correct. Read both texts again.':'إجابة غير صحيحة. اقرأ النصّين مرة أخرى.','Check this answer. Read the story again.':'راجع هذه الإجابة. اقرأ القصة مرة أخرى.','Show sample answer':'عرض إجابة نموذجية','Sample answer:':'إجابة نموذجية:',
+'Tap a gap to choose a word.':'اضغط على الفراغ لاختيار الكلمة.','Tap to choose a follow-on text (A–F)':'اضغط لاختيار النص المكمّل (من A إلى F)',
+'Your paragraph':'فقرتك','Your email':'رسالتك','Tick what you have written about:':'ضع علامة أمام كل ما كتبت عنه:','Email check':'مراجعة الرسالة','Done':'تم','Not yet':'ليس بعد','Found':'موجودة','Not found':'غير موجودة','Now check these yourself:':'والآن راجع هذه النقاط بنفسك:',
+'A greeting, such as Hi Salim,':'تحية في البداية','An ending, such as Best wishes, and your name':'خاتمة ثم اسمك','All the boxes ticked':'وضع علامة في كل المربعات',
+'Every sentence starts with a capital letter and ends with a full stop.':'تبدأ كل جملة بحرف كبير وتنتهي بنقطة.','Every sentence has a verb, such as is, has, lives or eats.':'في كل جملة فعل.','The spelling matches the fact file.':'الإملاء مطابق لبطاقة المعلومات.','I used paragraphs.':'قسّمت الرسالة إلى فقرات.','I used the correct tense.':'استخدمت زمن الفعل الصحيح.',
+'Copy my paragraph':'نسخ فقرتي','Copy my email':'نسخ رسالتي','Show model answer':'عرض الإجابة النموذجية','Hide model answer':'إخفاء الإجابة النموذجية','Write your paragraph first.':'اكتب فقرتك أولًا.','Write your email first.':'اكتب رسالتك أولًا.',
+'Your writing is selected. Press and hold it, then choose Copy.':'تم تحديد كتابتك. اضغط عليها مطوّلًا ثم اختر نسخ.','Copied. You can paste it into a message to your teacher.':'تم النسخ. يمكنك لصقها في رسالة إلى معلمك.'};
+const T=e=>two(e,AR[e]??(console.error('No Arabic for: '+e),''));
+const READ5='اقرأ المقاطع الخمسة المرقّمة من 1 إلى 5. طابق كل مقطع مع النص (من A إلى F) الذي يكمله بأفضل شكل. يوجد حرف واحد زائد لا تحتاج إليه.';
+const talk=n=>`سوف تستمع إلى حوار بين ${n}. استمع، ثم ظلّل الدائرة لكل عبارة لتبيّن هل هي صواب (True) أم خطأ (False).`;
+const animal=n=>`اكتب فقرة عن <b>حيوان مشهور</b> اسمه <b>${n}</b>. استخدم <b>جميع</b> المعلومات الموجودة في المربع. يجب أن تكون كتابتك صحيحة ومنظمة.`;
+const HOWAR={L1:'سوف تستمع إلى خمسة أشخاص يتحدثون. استمع، ثم ظلّل الدائرة بجانب الإجابة الصحيحة لكل سؤال.',L2_Set1:talk('نادية وعمر'),L2_Set2:talk('ريم وزياد'),L2_Set3:talk('خالد وسارة'),GV:'اقرأ النص أدناه واختر الكلمة الصحيحة (A أو B أو C) لكل فراغ من 1 إلى 10.',
+R1_Set1:READ5.replace('من 1 إلى 5.','من 1 إلى 5 عن الترفيه والحيوانات والسفر.'),R1:READ5,R2:'اقرأ القصة أدناه واكتب إجابة <b>قصيرة</b> عن كل سؤال من 1 إلى 5.',
+W1_Set1:'انظر إلى المعلومات السبع في البطاقة أدناه عن حيوان من المنهج. اكتب فقرة كاملة (نصًّا معلوماتيًّا) تتضمن <b>المعلومات السبع كلها</b>. اكتب جملًا كاملة ولا تستخدم الاختصارات.',W1_Set2:animal('سلحفاة ماتا ماتا'),W1_Set3:animal('قرش المطرقة الكبير'),W2:'أكمل المهمة التالية. اكتب <b>80 كلمة على الأقل</b>. يجب أن تكون كتابتك منظمة وواضحة.'};
+const HOW='You are going to hear five people speaking. Listen, and for each question, shade in the bubble next to the correct answer.';
+const $=i=>document.getElementById(i),L='ABCDEF',a=$('au');let S;
+const key=()=>S.id+'_v'+(S.v||2);
+const picks=()=>S.essay?[$('ess')?.value||'',[...document.querySelectorAll('#ck input')].map(e=>e.checked?1:0).join('')]:S.story?S.qs.map((_,i)=>$('a'+(i+1))?.value||''):S.qs.map((_,i)=>document.querySelector(`[name=q${i+1}]:checked`)?.value||'');
+const load=()=>{try{return JSON.parse(localStorage.getItem(key()))||[]}catch{return []}};
+const save=v=>{try{localStorage.setItem(key(),JSON.stringify(v))}catch{}};
+const nw=()=>(picks()[0].match(/[^\s.,!?;:]+/g)||[]).length;
+const count=()=>{if(S.essay){const w=nw();$('n').innerHTML=two(`${w} ${w===1?'word':'words'}`+(S.min?` (write at least ${S.min})`:''),`عدد الكلمات: ${w}`+(S.min?` (اكتب ${S.min} على الأقل)`:''));return}const k=picks().filter(v=>v.trim()).length;$('n').innerHTML=two(`${k} of ${S.qs.length} answered`,`أجبت عن ${k} من ${S.qs.length}`)};
+const wipe=()=>{if($('fb'))$('fb').innerHTML='';document.querySelectorAll('.o,.ans').forEach(o=>o.classList.remove('good','bad'));document.querySelectorAll('.r').forEach(r=>r.textContent='')};
+const er=()=>{$('noau').hidden=!a.error};a.addEventListener('error',er);a.addEventListener('loadedmetadata',er);
+const ALL=SECTIONS.flatMap(c=>c.sets.map((s,i)=>({c,s,i,hash:`#${c.slug}-set-${i+1}`})));
+const pic=([q,h,W,alts],i)=>`<fieldset><legend><b>${i+1}</b><span>${q}</span></legend><div class="opts" style="grid-template-columns:${W.map(w=>`minmax(0,${w}fr)`).join(' ')}">${alts.map((t,k)=>`<label class="o${S.strip?' s':S.left?' f':''}" style="--a:${W[k]}/${h};aspect-ratio:${W[k]}/${h}"><img src="images/${S.id}_Q${i+1}_${L[k]}.png" alt="${t}"><input type="radio" id="q${i+1}${L[k]}" name="q${i+1}" value="${L[k]}"><span class="l" aria-hidden="true">${L[k]}</span><span class="b"></span></label>`).join('')}</div><p class="r" id="r${i+1}"></p></fieldset>`;
+const tf=([q],i)=>`<fieldset><div class="row"><legend id="t${i+1}"><b>${i+1}</b><span>${q}</span></legend><div class="tf" role="radiogroup" aria-labelledby="t${i+1}">${['True','False'].map(w=>`<label class="o t"><input type="radio" id="q${i+1}${w[0]}" name="q${i+1}" value="${w[0]}"><span class="b"></span><span>${w}</span></label>`).join('')}</div><p class="r" id="r${i+1}"></p></div></fieldset>`;
+// Text with gaps: {3} marks gap 3. The chosen word shows in the text and in its sentence.
+const sent=n=>S.text.flatMap(p=>p.replace(/([.!?]”?)\s+(?=[“A-Z])/g,'$1\n').split('\n')).find(x=>x.includes(`{${n}}`));
+const fill=(x,f)=>x.replace(/( ?)\{(\d+)\}/g,(_,sp,n)=>{const v=picks()[n-1],w=v?S.qs[n-1][L.indexOf(v)]:'';return (w[0]==='’'?'':sp)+f(+n,w)});
+const words=(o,i)=>`<fieldset><legend><b>${i+1}</b><span class="q" id="s${i+1}"></span></legend><div class="ws">${o.map((w,k)=>`<label class="o w3"><input type="radio" id="q${i+1}${L[k]}" name="q${i+1}" value="${L[k]}"><span class="b">${L[k]}</span><span>${w}</span></label>`).join('')}</div><p class="r" id="r${i+1}"></p></fieldset>`;
+// Matching: each excerpt opens the list of follow-on texts in place.
+const match=([q],i)=>`<fieldset><legend><b>${i+1}</b><span>${q}</span></legend><button type="button" class="o slot" id="sl${i+1}" data-n="${i+1}" aria-expanded="false" aria-controls="pn${i+1}"></button><div class="pn" id="pn${i+1}" hidden>${S.follow.map((t,k)=>`<label class="o fo"><input type="radio" id="q${i+1}${L[k]}" name="q${i+1}" value="${L[k]}"><span class="b">${L[k]}</span><span>${t}<em></em></span></label>`).join('')}</div><p class="r" id="r${i+1}"></p></fieldset>`;
+const slots=()=>{const p=picks();S.qs.forEach((_,i)=>{const v=p[i];$('sl'+(i+1)).innerHTML=v?`<b>${v}</b><span>${S.follow[L.indexOf(v)]}</span>`:`<span>${T('Tap to choose a follow-on text (A–F)')}</span>`;$('sl'+(i+1)).classList.toggle('no',!v);
+  $('pn'+(i+1)).querySelectorAll('.fo').forEach((o,k)=>{const u=p.flatMap((x,j)=>x===L[k]&&j!==i?[j+1]:[]);o.querySelector('em').textContent=u.length?` Used for ${u.join(', ')} · مستخدم`:''})})};
+const tog=(n,open)=>S.qs.forEach((_,i)=>{const on=open&&i+1===n;$('pn'+(i+1)).hidden=!on;$('sl'+(i+1)).setAttribute('aria-expanded',on)});
+$('qs').addEventListener('click',e=>{const b=e.target.closest('.slot'),o=e.target.closest('.fo');if(b)tog(+b.dataset.n,b.getAttribute('aria-expanded')!=='true');else if(o&&e.target.matches('input')&&e.detail){const sl=o.closest('fieldset').querySelector('.slot');setTimeout(()=>{if(sl.getAttribute('aria-expanded')==='true')tog(0)},150)}});
+const gaps=()=>{if(S.follow)return slots();if(!S.text)return;
+  $('txt').innerHTML=`<p class="tip">${T('Tap a gap to choose a word.')}</p>`+S.text.map(p=>`<p>${fill(p,(n,w)=>`<button type="button" class="gap${w?'':' no'}" data-n="${n}" aria-label="Gap ${n}${w?': '+w:''}">${w||n}</button>`)}</p>`).join('');
+  S.qs.forEach((_,i)=>{$(`s${i+1}`).innerHTML=fill(sent(i+1),(n,w)=>n===i+1?`<span class="cur">${w||'______'}</span>`:`<span class="oth">${w||`(${n}) ____`}</span>`)})};
+const shut=()=>{document.querySelector('.pop')?.remove();document.querySelector('.gap.on')?.classList.remove('on')};
+const open3=g=>{const n=+g.dataset.n,was=g.classList.contains('on'),now=picks()[n-1];shut();if(was)return;
+  g.classList.add('on');const d=document.createElement('div');d.className='pop';d.setAttribute('role','group');d.setAttribute('aria-label',`Choices for gap ${n}`);
+  d.innerHTML=`<p>${fill(sent(n),(m,w)=>m===n?`<b>${w||'______'}</b>`:w||`(${m}) ____`)}</p>`+S.qs[n-1].map((w,k)=>`<button type="button" class="pk${now===L[k]?' sel':''}" data-n="${n}" data-l="${L[k]}"><b>${L[k]}</b>${w}</button>`).join('');
+  d.style.top=g.offsetTop+g.offsetHeight+8+'px';$('txt').append(d)};
+const choose=k=>{const n=k.dataset.n,e=$(`q${n}${k.dataset.l}`);e.checked=true;e.dispatchEvent(new Event('change',{bubbles:true}));document.querySelector(`.gap[data-n="${n}"]`)?.focus({preventScroll:true})};
+document.addEventListener('click',e=>{const k=e.target.closest('.pk'),g=e.target.closest('.gap');if(k)choose(k);else if(g)open3(g);else if(!e.target.closest('.pop'))shut()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')shut()});
+// Short written answers: tidy the answer, forgive one wrong letter in the key words, then test the patterns.
+const near=(a,b)=>{if(a===b)return true;if(Math.abs(a.length-b.length)>1)return false;let i=0;while(i<a.length&&a[i]===b[i])i++;const x=a.slice(i),y=b.slice(i);return x.slice(1)===y||x===y.slice(1)||x.slice(1)===y.slice(1)||(x[0]===y[1]&&x[1]===y[0]&&x.slice(2)===y.slice(2))};
+const tidy=(v,keys)=>v.toLowerCase().replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[^a-z0-9]+/g,' ').trim().split(' ').map(w=>w==='driving'?w:keys.split(' ').find(k=>k&&near(w,k))||w).join(' ');
+const good=(v,[,,ok,no,keys])=>{const t=tidy(v,keys);return ok.test(t)&&!(no&&no.test(t))};
+const write=([q],i)=>`<fieldset><legend><b>${i+1}</b><label for="a${i+1}">${q}</label></legend><input class="ans" id="a${i+1}" type="text" maxlength="160" autocomplete="off" spellcheck="false" placeholder="Short answer · إجابة قصيرة"><p class="r" id="r${i+1}"></p></fieldset>`;
+$('qs').addEventListener('input',e=>{if(e.target.matches('.ans')){wipe();save(picks());count()}});
+$('qs').addEventListener('click',e=>{const b=e.target.closest('.rev');if(b)b.replaceWith(Object.assign(document.createElement('span'),{className:'smp',innerHTML:T('Sample answer:')+`<span class="en"><b>${S.qs[b.dataset.n][1]}</b></span>`}))});
+const kind=()=>S.min?'email':'paragraph';
+const essay=()=>`<fieldset><legend><label for="ess">${T('Your '+kind())}</label></legend><textarea class="ans" id="ess" rows="12" maxlength="4000" spellcheck="false" placeholder="Write your ${kind()} here · اكتب هنا بالإنجليزية"></textarea>${S.min?`<div id="ck"><p class="msg">${T('Tick what you have written about:')}</p>${S.ticks.map((t,i)=>`<label><input type="checkbox" id="k${i+1}"><span>${t}</span></label>`).join('')}</div>`:''}<div id="fb" role="status"></div></fieldset>`;
+// Short forms such as it's and don't. Ownership (Oman's) is fine.
+const short=v=>[...new Set((v.replace(/’/g,"'").match(/\b\w+n't\b|\b\w+'(?:re|ve|ll|m|d)\b|\b(?:it|that|there|he|she|what|who|let)'s\b|\betc\b|\be\.g\.|&/gi)||[]))];
+const self=(list,k)=>`<p class="msg">${T('Now check these yourself:')}</p><ul>${list.map(x=>`<li>${T(x)}</li>`).join('')}</ul><div class="act"><button type="button" id="cp">${T('Copy my '+k)}</button><button type="button" id="md">${T('Show model answer')}</button></div><p id="cpm" role="status"></p><blockquote id="mo" hidden></blockquote>`;
+const CAP='Every sentence starts with a capital letter and ends with a full stop.';
+const mail=v=>{const w=nw(),k=[...document.querySelectorAll('#ck input')].filter(e=>!e.checked).length,
+  c=[[w>=S.min,two(`At least ${S.min} words (you have ${w})`,`${S.min} كلمة على الأقل (لديك ${w})`)],[/^(hi|hello|hey|dear)\b/i.test(v),T('A greeting, such as Hi Salim,')],[/\b(wishes|regards|love|see you|friend|yours|bye|goodbye|take care|soon|sincerely|cheers|from)\b/i.test(v.slice(-60)),T('An ending, such as Best wishes, and your name')],[!k,k?two(`All the boxes ticked (${k} left)`,`وضع علامة في كل المربعات (بقي ${k})`):T('All the boxes ticked')]];
+  $('fb').innerHTML=`<p class="msg">${T('Email check')}</p><ul class="pts">${c.map(([o,x])=>`<li class="${o?'in':''}"><b>${T(o?'Done':'Not yet')}</b><span>${x}</span></li>`).join('')}</ul>`+self([CAP,'I used paragraphs.','I used the correct tense.'],'email');tools()};
+const review=()=>{const v=picks()[0].trim();if(!v){$('fb').innerHTML=`<p class="msg">${T('Write your '+kind()+' first.')}</p>`;return}
+  if(S.min)return mail(v);
+  const t=tidy(v,S.keys),ok=S.points.map(([,...x])=>x.every(p=>p.test(t))),m=ok.filter(Boolean).length,f=S.full?short(v):[],z=S.points.length;
+  $('fb').innerHTML=`<p class="msg">${two(`Points found: ${m} out of ${z}`,`النقاط الموجودة: ${m} من ${z}`)}</p><ul class="pts">${S.points.map(([w],i)=>`<li class="${ok[i]?'in':''}"><b>${T(ok[i]?'Found':'Not found')}</b><span>${w}</span></li>`).join('')}</ul><p class="msg" id="sf" hidden>${two('Write these short forms in full: <span id="sfl"></span>','اكتب هذه الاختصارات بشكل كامل.')}</p>`+self([CAP,'Every sentence has a verb, such as is, has, lives or eats.','The spelling matches the fact file.'],'paragraph');
+  tools();
+  if(f.length){$('sf').hidden=false;$('sfl').textContent=f.join(', ')}
+  const w=nw();$('n').innerHTML=two(`${w} ${w===1?'word':'words'}. Points found: ${m} out of ${z}`,`عدد الكلمات: ${w}. النقاط الموجودة: ${m} من ${z}`)};
+// The copy and model answer buttons.
+const tools=()=>{mark('✓');note();$('mo').textContent=S.model;
+  $('md').onclick=()=>{const h=$('mo').hidden=!$('mo').hidden;$('md').innerHTML=T(h?'Show model answer':'Hide model answer')};
+  $('cp').onclick=()=>{const no=()=>{$('ess').focus();$('ess').select();$('cpm').innerHTML=T('Your writing is selected. Press and hold it, then choose Copy.')};
+    try{navigator.clipboard.writeText(picks()[0]).then(()=>{$('cpm').innerHTML=T('Copied. You can paste it into a message to your teacher.')},no)}catch{no()}}};
+const links=(el,list)=>{$(el).innerHTML=list.map(([h,t,on])=>`<a href="${h}"${on?' aria-current="page"':''}>${t}</a>`).join('')};
+const calm=()=>{delete $('clr').dataset.ask;$('clr').innerHTML=T(S.essay?'Clear '+kind():'Clear answers')};
+const GROUPS=[{g:'l',icon:'i-listen',name:'Listening',say:'Listen and answer'},{g:'g',icon:'i-grammar',name:'Grammar',full:'Grammar / Vocabulary',say:'Words and grammar in use'},{g:'r',icon:'i-read',name:'Reading',say:'Read and understand'},{g:'w',icon:'i-write',name:'Writing',say:'Write your ideas'}];
+const DO={'listening-1':'choose the picture','listening-2':'true or false','grammar':'fill in the gaps','reading-1':'match the texts','reading-2':'short answers','writing-1':'fact file','writing-2':'email'};
+const of=g=>SECTIONS.filter(c=>c.slug[0]===g);
+const HOUSE='<svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#fec20f"/><path d="M8 17.500 17 9.500l9 8M11 16v9h12v-9" fill="none" stroke="#0b2265" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 25v-5h4v5" fill="#0b2265"/></svg>';
+// The last mark for each set, kept on this phone.
+const marks=()=>{try{return JSON.parse(localStorage.getItem('marks'))||{}}catch{return {}}};
+const mark=v=>{const m=marks();if(v)m[S.id]=v;else delete m[S.id];try{localStorage.setItem('marks',JSON.stringify(m))}catch{}chips()};
+const pills=(c,now)=>{const m=marks();return c.sets.map((x,i)=>`<a href="#${c.slug}-set-${i+1}"${x===now?' aria-current="page"':''}>${two(`Set ${i+1}${m[x.id]?`<small>${m[x.id]}</small>`:''}`,`المجموعة ${i+1}`)}</a>`).join('')};
+const chips=()=>{$('nav').innerHTML=pills(SECTIONS.find(c=>c.sets.includes(S)),S)};
+const menu=g=>{document.body.dataset.g=g||'w';$('sec').innerHTML=`<a href="#home"${g?'':' aria-current="page"'}>${HOUSE}<span>${T('Home')}</span></a>`+GROUPS.map(x=>`<a data-g="${x.g}" href="#${of(x.g)[0].slug}-set-1"${x.g===g?' aria-current="page"':''}><img src="art/${x.icon}.webp" alt="" width="34" height="34"><span>${T(x.name)}</span></a>`).join('');$('home').hidden=!!g;$('page').hidden=!g};
+const home=()=>{S=null;a.pause();menu();const d=ALL.filter(x=>marks()[x.s.id]).length;
+  $('list').innerHTML=`<div class="pr"><p>${d?two(`You have checked ${d} of ${ALL.length} sets`,`راجعت ${d} من ${ALL.length} مجموعة`):two(`Choose a set to start. There are ${ALL.length} sets.`,`اختر مجموعة للبدء. توجد ${ALL.length} مجموعة.`)}</p><div><i style="width:${d/ALL.length*100}%"></i></div><p id="ppl"></p></div>`+GROUPS.map(x=>`<div class="gr" data-g="${x.g}"><div><img src="art/${x.icon}.webp" alt="" width="62" height="62"><span><h2>${T(x.full||x.name)}</h2><p>${T(x.say)}</p></span></div>${of(x.g).map(c=>`<section><h3>${of(x.g).length>1?two(`${c.name} <i>– ${DO[c.slug]}</i>`,`${AR[c.name]} <i>– ${AR[DO[c.slug]]}</i>`):T('Fill in the gaps')}</h3><nav class="sets" aria-label="${c.name}">${pills(c)}</nav></section>`).join('')}</div>`).join('');people()};
+const draw=()=>{
+  $('stats').hidden=location.hash!=='#stats';if(location.hash==='#stats'){S=null;a.pause();menu();$('home').hidden=true;stats();return}
+  if(!ALL.some(x=>x.hash===location.hash)){const back=S;home();if(back)scrollTo(0,0);return}
+  const n=Math.max(0,ALL.findIndex(x=>x.hash===location.hash)),{c,s,i:at}=ALL[n];if(S===s)return;
+  S=s;
+  menu(c.slug[0]);const p2=of(c.slug[0]);$('parts').hidden=p2.length<2;links('parts',p2.map(x=>[`#${x.slug}-set-1`,T(x.name),x===c]));chips();$('pic').src=`art/s-${c.slug}.webp`;
+  $('h').innerHTML=T(c.name);$('sub').innerHTML=T(c.sub);$('how').innerHTML=two(S.how||HOW,HOWAR[S.id]||HOWAR[S.id.split('_')[0]]);
+  $('qs').innerHTML=S.essay?essay():S.qs.map(S.story?write:S.follow?match:S.text?words:S.tf?tf:pic).join('');
+  load().forEach((v,i)=>{if(S.essay){if(i===0)$('ess').value=v;else[...v].forEach((c,k)=>{if($('k'+(k+1)))$('k'+(k+1)).checked=c==='1'});return}if(S.story){if($('a'+(i+1)))$('a'+(i+1)).value=v;return}const e=v&&$(`q${i+1}${v}`);if(e)e.checked=true});count();
+  $('txt').hidden=!(S.text||S.story||S.essay);$('chk').innerHTML=T(S.essay?'Check my '+kind():'Check my answers');calm();if(S.min)$('txt').innerHTML=`<p><b>Situation <bdi lang="ar">(الموقف)</bdi>:</b> ${S.sit}</p><p><b>Task <bdi lang="ar">(المهمة)</bdi>:</b> ${S.task}</p>`;else if(S.essay)$('txt').innerHTML=`<div class="ff"><h2>${S.points[0][0]}</h2>${S.points.slice(1).map(([w])=>`<p>${w}</p>`).join('')}</div>`;if(S.story)$('txt').innerHTML=`<h2>${S.title}</h2>`+S.story.map(p=>`<p>${p}</p>`).join('');gaps();
+  const quiet=!/^listening/.test(c.slug);$('bar').hidden=quiet;if(quiet){a.pause();a.removeAttribute('src');a.load()}else a.src=`audio/${S.id}.mp3`;$('noau').hidden=true;
+  const x=$('nx'),m=ALL[n+1];x.hidden=false;x.href=m?m.hash:'#home';x.innerHTML=!m?T('Back to home'):m.c===c?two(`Go to Set ${m.i+1}`,`انتقل إلى المجموعة ${m.i+1}`):two(`Go to ${m.c.name}`,`انتقل إلى ${AR[m.c.name]}`);
+  scrollTo(0,0);
+};
+// ---- Anonymous counters in Firestore. No names: only totals. Each phone counts once per question.
+const CFG=window.BOOKLET||{},LIVE=!!(CFG.projectId&&CFG.apiKey),ROOT=`projects/${CFG.projectId}/databases/(default)/documents`,API=`https://firestore.googleapis.com/v1/${ROOT}`,KEY=`key=${encodeURIComponent(CFG.apiKey||'')}`;
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+let timer=0,busy=false;
+const later=ms=>{clearTimeout(timer);timer=setTimeout(flush,ms)};
+const add=(doc,f,once=f)=>{if(!LIVE||get('nocount',0))return;const seen=get('seen',{}),q=get('queue',{});
+  if(once){if((seen[doc]??={})[once])return;seen[doc][once]=1;put('seen',seen)}
+  (q[doc]??={})[f]=1;put('queue',q);later(4000+Math.random()*4000)};
+// Sends what is waiting. Anything that fails goes back in the queue and is tried again.
+const flush=async keep=>{if(busy&&keep!==true)return later(3000);const q=get('queue',{}),docs=Object.keys(q);if(!docs.length)return;busy=true;put('queue',{});
+  await Promise.all(docs.map(async d=>{try{const x=await fetch(`${API}:commit?${KEY}`,{method:'POST',keepalive:keep===true,headers:{'Content-Type':'text/plain'},body:JSON.stringify({writes:[{transform:{document:`${ROOT}/booklet/${d}`,fieldTransforms:Object.keys(q[d]).map(k=>({fieldPath:k,increment:{integerValue:'1'}}))}}]})});if(!x.ok)throw x.status}
+    catch{const w=get('queue',{});w[d]={...q[d],...w[d]};put('queue',w)}}));
+  busy=false;if(Object.keys(get('queue',{})).length)later(30000)};
+const note=()=>{if(!LIVE||!S)return;const p=picks();if(S.essay){if(p[0].trim()){add(S.id,'a0');add(S.id,'a1')}}else p.forEach((v,i)=>{if(v.trim()){add(S.id,'a0');add(S.id,'a'+(i+1))}})};
+const first=(i,ok)=>add(S.id,(ok?'c':'w')+(i+1),'x'+(i+1));
+// Leaving the page or switching to another app sends what is waiting straight away.
+addEventListener('pagehide',()=>flush(true));document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')flush(true)});
+$('qs').addEventListener('change',()=>{if(S&&!S.essay)note()});
+const read=async path=>{const x=await fetch(`${API}/${path}${path.includes('?')?'&':'?'}${KEY}`);if(x.status===404)return {};if(!x.ok)throw x.status;return x.json()};
+const nums=d=>Object.fromEntries(Object.entries(d.fields||{}).map(([k,v])=>[k,+v.integerValue||0]));
+const people=async()=>{if(!LIVE)return;try{const n=nums(await read('booklet/visits')).people||0;if(n&&$('ppl'))$('ppl').innerHTML=two(`Opened by ${n} ${n===1?'person':'people'}`,`عدد من فتحوا الكتيب: ${n}`)}catch{}};
+const label=(s,i)=>s.essay?'Wrote and checked the '+(s.min?'email':'paragraph'):s.text?`Gap ${i+1}: ${s.qs[i][L.indexOf(s.key[i])]}`:s.qs[i][0];
+const stats=async()=>{const box=$('stats'),top=`<h1>${two('Booklet results','نتائج الكتيب')}</h1>`,msg=(e,a)=>{box.innerHTML=`${top}<div class="box"><p>${two(e,a)}</p></div>`};
+  if(!LIVE)return msg('The counter is not connected yet. Add your Firebase values to config.js.','لم يتم ربط العدّاد بعد. أضف قيم Firebase إلى ملف config.js.');
+  msg('Loading…','جارٍ التحميل…');let all;
+  try{all=Object.fromEntries(((await read('booklet?pageSize=100')).documents||[]).map(d=>[d.name.split('/').pop(),nums(d)]))}
+  catch(e){return msg(e===403?'Firebase refused the request (403). Check that the rules are published.':`The results did not load (${typeof e==='number'?e:'no connection'}). Check the values in config.js and your internet.`,'لم يتم تحميل النتائج. تحقّق من القواعد ومن ملف config.js ومن الإنترنت.')}
+  if(location.hash!=='#stats')return;
+  const v=all.visits||{},base=Math.max(v.people||0,1);
+  box.innerHTML=`${top}<div class="big"><div><b>${v.people||0}</b>${two('people (phones)','أشخاص (أجهزة)')}</div><div><b>${v.opens||0}</b>${two('times opened','مرات الفتح')}</div></div>`+
+  ALL.map(({c,s,i})=>{const d=all[s.id]||{},n=s.essay?1:s.qs.length,q=[...Array(n)].map((_,k)=>({a:d['a'+(k+1)]||0,c:d['c'+(k+1)]||0,w:d['w'+(k+1)]||0})),m=d.a0||0,C=q.reduce((t,x)=>t+x.c,0),W=q.reduce((t,x)=>t+x.w,0);
+    return `<details class="stat" data-g="${c.slug[0]}"><summary><span>${c.name}, Set ${i+1}</span><span>${m}</span><small>${m?`${m} ${m===1?'person':'people'} answered`:'No answers yet'}${C+W?`. ${Math.round(C/(C+W)*100)}% correct first time`:''}</small></summary><ol>${q.map((x,k)=>`<li><span>${n>1?k+1+'. ':''}${label(s,k)}</span><div><i style="width:${Math.min(100,x.a/base*100)}%"></i></div><p><span>${x.a} answered</span>${x.c+x.w?`<span>${Math.round(x.c/(x.c+x.w)*100)}% correct first time (${x.c} of ${x.c+x.w})</span>`:''}</p></li>`).join('')}</ol></details>`}).join('')+
+  `<div class="box"><button type="button" id="again">${two('Refresh','تحديث')}</button><label><input type="checkbox" id="nc"${get('nocount',0)?' checked':''}><span>${two('Do not count this phone or computer','لا تحسب هذا الجهاز')}</span></label></div>`;
+  $('again').onclick=stats;$('nc').onchange=e=>{put('nocount',e.target.checked?1:0);if(e.target.checked)put('queue',{})}};
+addEventListener('hashchange',draw);draw();
+if(location.hash!=='#stats'){add('visits','people');add('visits','opens',null);later(1500+Math.random()*2500)}
+// The player sticks just below the menu, whatever the menu's height.
+const bar=document.querySelector('.top'),fit=()=>document.documentElement.style.setProperty('--h',bar.offsetHeight+'px');fit();const ro=new ResizeObserver(fit);ro.observe(bar);
+$('qs').addEventListener('change',e=>{if(S.essay&&e.target.closest('#ck')){$('fb').innerHTML='';save(picks());count()}if(S.story||S.essay)return;wipe();save(picks());count();gaps()});
+$('clr').onclick=()=>{if(S.essay){if(!picks()[0].trim()&&!/1/.test(picks()[1]))return;if(!$('clr').dataset.ask){$('clr').dataset.ask=1;$('clr').innerHTML=T('Tap again to clear');setTimeout(calm,4000);return}calm();$('ess').value='';document.querySelectorAll('#ck input').forEach(e=>e.checked=false);wipe();save([]);count();mark();return}document.querySelectorAll('#qs input').forEach(e=>{if(S.story)e.value='';else e.checked=false});wipe();save([]);count();gaps();mark()};
+$('chk').hidden=false;
+$('chk').onclick=()=>{if(S.essay)return review();note();const p=picks();wipe();let m=0;p.forEach((v,i)=>{if(S.story){v=v.trim();const y=!!v&&good(v,S.qs[i]),p=$(`r${i+1}`);m+=y;if(v)first(i,y);if(v)$(`a${i+1}`).classList.add(y?'good':'bad');p.innerHTML=T(!v?'Not answered yet.':y?'Correct':'Check this answer. '+S.again);p.className='r '+(y?'ok':'no');if(v&&!y)p.insertAdjacentHTML('beforeend',`<button type="button" class="rev" data-n="${i}">${T('Show sample answer')}</button>`);return}const ok=v===S.key[i];m+=ok;if(v){first(i,ok);$(`q${i+1}${v}`).parentNode.classList.add(ok?'good':'bad');$('sl'+(i+1))?.classList.add(ok?'good':'bad')}$(`r${i+1}`).innerHTML=T(!v?'Not answered yet.':ok?'Correct':'Not correct. '+(S.again||'Listen again.'));$(`r${i+1}`).className='r '+(ok?'ok':'no')});const z=S.qs.length;$('n').innerHTML=two(`${m===z?'Excellent! ':''}Your mark: ${m} out of ${z}`,`${m===z?'ممتاز! ':''}درجتك: ${m} من ${z}`);mark(`${m}/${S.qs.length}`)};
+}</script></body></html>
